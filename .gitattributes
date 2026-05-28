@@ -1,0 +1,10 @@
+# 源码文件
+*.py text diff=python eol=lf
+
+# ROM文件（二进制，禁止文本合并）
+*.ch8 binary -diff
+
+# 锁文件与配置
+uv.lock text eol=lf
+*.toml text eol=lf
+*.md text eol=lf
